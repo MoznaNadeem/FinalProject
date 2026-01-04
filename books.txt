@@ -1,0 +1,21 @@
+BK5001|1500|0|Robert Martin|Clean Code
+BK5002|2100.5|1|Bjarne Stroustrup|C++ Programming Language
+BK5003|1200|0|Erich Gamma|Design Patterns
+BK5004|950|0|Thomas Cormen|Algorithms Unlocked
+BK5005|1800.75|1|Steve McConnell|Code Complete
+BK5006|1100|0|Andrew Hunt|The Pragmatic Programmer
+BK5007|2500|0|Donald Knuth|Art of Programming
+BK5008|850|0|Gayle McDowell|Cracking the Coding Interview
+BK5009|1350.25|1|Jon Bentley|Programming Pearls
+BK5010|1600|0|Martin Fowler|Refactoring
+BK5011|999.99|0|Kent Beck|Test Driven Development
+BK5012|1450|1|Charles Petzold|Code: Hidden Language
+BK5013|1750.5|0|Stuart Russell|Artificial Intelligence
+BK5014|1250|0|Abraham Silberschatz|Operating System Concepts
+BK5015|800|0|Scott Meyers|Effective C++
+BK5016|2200|1|Margaret Rouse|Cloud Computing Guide
+BK5017|1900|0|Herbert Schildt|Java The Complete Reference
+BK5018|650|0|Yashavant Kanetkar|Let Us C
+BK5019|1550|0|Douglas Comer|Computer Networks
+BK5020|1300.75|1|Michael Sipser|Theory of Computation
+BK1234|700|0|Tony|Starting with c++
